@@ -70,3 +70,16 @@ By default, power-options will generate 5 profiles: Powersave++, Powersave, Bala
 
 # Kernel Settings
 
+|  	| Powersave++ 	| Powersave 	| Balanced 	| Performance 	| Performance++ 	|
+|---	|---	|---	|---	|---	|---	|
+| Disable NMI watchdog 	| true 	| true 	| true 	| true 	| true 	|
+| VM Writeback 	| 60 	| 45 	| 30 	| 15 	| 15 	|
+| Laptop Mode 	| 5 	| 5 	| 5 	| 5 	| 2 	|
+
+# Sleep/timeout Settings
+
+|  	| Powersave++ 	| Powersave 	| Balanced 	| Performance 	| Performance++ 	|
+|---	|---	|---	|---	|---	|---	|
+| Turn off screen 	| 10 minutes 	| 15 minutes 	| 20 minutes 	| 30 minutes 	| 45 minutes 	|
+| Suspend 	| 15 minutes 	| 20 minutes 	| 30 minutes 	| 45 minutes 	| 60 minutes 	|
+
